@@ -1,0 +1,35 @@
+name: Preise und Bestand aktualisieren
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # alle 3 Stunden (UTC)
+  workflow_dispatch:          # manuell: Actions → "Preise und Bestand aktualisieren" → Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aktualisieren
+  cancel-in-progress: false
+
+jobs:
+  aktualisieren:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Daten holen
+        run: node scripts/aktualisieren.mjs
+      - name: Änderungen speichern
+        run: |
+          git config user.name "kartenportal-bot"
+          git config user.email "kartenportal-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            git commit -m "Preise/Bestand aktualisiert"
+            git push
+          fi
