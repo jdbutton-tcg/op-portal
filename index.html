@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Piece TCG – Kartenportal</title>
+<meta name="description" content="One Piece Card Game Einzelkarten und Bulk aus privater Sammlung – mit Cardmarket-Preisen und Preisvorschlag.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap hero">
+    <div class="hero-text">
+      <h1 id="shopName">One Piece TCG</h1>
+      <p id="untertitel">Karten auswählen, Preis vorschlagen, Antwort per E-Mail.</p>
+      <div class="stat" id="stat">Lade Karten …</div>
+      <nav>
+        <a href="#karten">Karten</a>
+        <a href="#versand">Versand &amp; Zahlung</a>
+        <a href="#" id="anfrageLink">Anfrage ohne Auswahl</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <div class="fan" id="fan" aria-label="Die wertvollsten Karten" hidden></div>
+  </div>
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path class="w1" d="M0 40 C 180 10 360 70 540 40 S 900 10 1080 40 S 1320 70 1440 45 V90 H0Z"/>
+    <path class="w2" d="M0 60 C 200 35 380 85 600 58 S 960 30 1180 60 S 1380 80 1440 66 V90 H0Z"/>
+  </svg>
+</header>
+<div class="banner" id="banner" hidden><div class="wrap">Vorschau mit Beispieldaten – Karten und Preise sind nur Platzhalter, Angebote werden nicht verschickt.</div></div>
+
+<main class="wrap" id="karten">
+  <div class="tools">
+    <div class="search"><label for="q">Suche</label><input id="q" type="search" placeholder="Name oder Nummer, z. B. Shanks oder OP01-120" autocomplete="off"></div>
+    <div><label for="fSet">Set</label><select id="fSet"><option value="">Alle Sets</option></select></div>
+    <div><label for="fRar">Seltenheit</label><select id="fRar"><option value="">Alle</option></select></div>
+    <div><label for="fTyp">Art</label><select id="fTyp"><option value="">Karten &amp; Bulk</option><option value="karte">Nur Einzelkarten</option><option value="bulk">Nur Bulk</option></select></div>
+    <div><label for="fSort">Sortieren</label><select id="fSort">
+      <option value="preis-ab">Preis absteigend</option>
+      <option value="preis-auf">Preis aufsteigend</option>
+      <option value="nummer">Kartennummer</option>
+      <option value="name">Name</option>
+    </select></div>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="liste"></div>
+  <button class="more" id="mehr" hidden>Weitere Karten anzeigen</button>
+</main>
+
+<section class="info wrap" id="versand">
+  <h2>Versand &amp; Zahlung</h2>
+  <p id="versandHinweis"></p>
+  <table class="stack" id="versandTab">
+    <thead><tr><th>Versandart</th><th>Geeignet für</th><th class="num">Porto + Verpackung</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="hint" id="versandFuss"></p>
+  <p><b>Zahlung:</b> <span id="zahlung"></span>. Versand nach Zahlungseingang.</p>
+  <p><b>So läuft es ab:</b> Du wählst Karten aus und schlägst einen Preis vor. Ich antworte per E-Mail mit Zusage, Absage oder Gegenangebot. Nach deiner Zusage bekommst du die Zahlungsdaten, nach Zahlungseingang geht die Sendung mit Sendungsnummer raus.</p>
+</section>
+
+<footer class="wrap">
+  <p id="preisStand"></p>
+  <p id="rechtshinweis"></p>
+  <p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+
+<div class="bar" id="bar" aria-live="polite">
+  <div class="wrap">
+    <span id="barText"></span>
+    <button class="primary" id="barBtn">Auswahl ansehen &amp; Preis vorschlagen</button>
+  </div>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <form id="form" novalidate>
+    <div class="dlg-head"><h2 id="dlgTitle">Dein Preisvorschlag</h2><button type="button" id="dlgClose">Schließen</button></div>
+    <div class="dlg-body" id="dlgBody">
+      <div class="sel-list" id="selList"></div>
+      <div class="sum" id="sum"></div>
+      <div class="two">
+        <div class="field">
+          <label for="angebot">Dein Preisvorschlag für die Karten (€)</label>
+          <input id="angebot" inputmode="decimal" placeholder="z. B. 45,00" autocomplete="off">
+          <div class="hint">ohne Versand</div>
+        </div>
+        <div class="field">
+          <label for="versandart">Versandart</label>
+          <select id="versandart"></select>
+          <div class="hint" id="versandInfo"></div>
+        </div>
+      </div>
+      <div class="two">
+        <div class="field"><label for="name">Dein Name</label><input id="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Deine E-Mail</label><input id="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="field">
+        <label for="nachricht">Nachricht (optional)</label>
+        <textarea id="nachricht" placeholder="Fragen, Wunschkarten, die nicht gelistet sind, Bulk-Wünsche …"></textarea>
+      </div>
+      <input class="hp" id="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="check"><input type="checkbox" id="dsgvo" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage per E-Mail verarbeitet werden (<a href="datenschutz.html" target="_blank">Datenschutz</a>).</span></label>
+      <div class="hint" id="rechtsDlg"></div>
+      <div class="status" id="status" hidden></div>
+      <button class="primary" type="submit" id="senden">Preisvorschlag senden</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="zoomDlg" class="zoom-dlg" aria-label="Karte ansehen">
+  <button type="button" id="zoomClose" class="zoom-x" aria-label="Schließen">×</button>
+  <div id="zoomBody" class="zoom-body"></div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

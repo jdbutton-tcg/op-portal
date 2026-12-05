@@ -1,0 +1,2 @@
+Hier kannst du eigene Kartenfotos ablegen (z. B. OP01-120-v2.jpg)
+und in der Tabelle in der Spalte "Bild" als bilder/OP01-120-v2.jpg eintragen.

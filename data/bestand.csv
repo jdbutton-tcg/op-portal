@@ -1,0 +1,14 @@
+Code,Name,Version,Seltenheit,Zustand,Anzahl,Typ,Richtpreis,Karten je Einheit,Cardmarket-ID,Cardmarket-Link,Bild,Notiz
+OP01-001,Roronoa Zoro,1,L,NM,2,Karte,,,,,,
+OP01-001,Roronoa Zoro,2,L Parallel,NM,1,Karte,,,,,,
+OP01-016,Nami,1,R,NM,4,Karte,,,,,,
+OP01-060,Donquixote Doflamingo,1,L,NM,1,Karte,,,,,,
+OP01-120,Shanks,1,SEC,NM,1,Karte,,,,,,
+OP01-120,Shanks,2,SEC Parallel,NM,1,Karte,,,,,,Im Toploader seit Pull
+OP02-001,Edward.Newgate,1,L,NM,1,Karte,,,,,,
+OP05-119,Monkey.D.Luffy,1,SEC,NM,1,Karte,,,,,,
+OP09-004,Shanks,1,,NM,2,Karte,,,,,,
+ST01-012,Monkey.D.Luffy,1,SR,EX,3,Karte,,,,,,
+BULK-C100,Bulk: 100 Commons gemischt (OP01–OP18),,C,NM–EX,10,Bulk,3.00,100,,,,Zufällig gemischt
+BULK-UC100,Bulk: 100 Uncommons gemischt (OP01–OP18),,UC,NM–EX,8,Bulk,4.00,100,,,,Zufällig gemischt
+BULK-R50,Bulk: 50 Rares gemischt,,R,NM–EX,5,Bulk,6.00,50,,,,Keine Doppelten

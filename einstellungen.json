@@ -1,0 +1,99 @@
+{
+  "shopName": "J.D. Button TCG",
+  "untertitel": "One Piece Card Game – Einzelkarten und Bulk aus meiner Sammlung. Karten auswählen, Preis vorschlagen, ich melde mich per E-Mail.",
+  "email": "j.d.button.tcg@gmail.com",
+  "formsubmitAdresse": "",
+  "bestandCsvUrl": "",
+  "kartenSprache": "Englisch",
+  "kartenbilder": {
+    "offiziell": true,
+    "basis": "https://en.onepiece-cardgame.com/images/cardlist/card/"
+  },
+  "zahlung": "Überweisung oder PayPal (Waren & Dienstleistungen)",
+  "rechtshinweis": "Privatverkauf aus meiner Sammlung. Keine Rücknahme, Gewährleistung ausgeschlossen.",
+  "vorschau": true,
+  "versand": {
+    "verpackung": 0.5,
+    "hinweis": "Versand nur innerhalb Deutschlands und immer mit Sendungsverfolgung. Porto und Verpackung zahlt der Käufer. Ausland auf Anfrage.",
+    "ueberHoechstwert": "Für diesen Warenwert gibt es keine Standard-Versandart. Ich mache dir ein Angebot für einen höher versicherten Versand.",
+    "arten": [
+      {
+        "id": "kompakt-einwurf",
+        "name": "Kompaktbrief + Einschreiben Einwurf",
+        "porto": {
+          "2026-01-01": 3.45,
+          "2027-01-01": 3.6
+        },
+        "maxKarten": 10,
+        "maxWert": 20,
+        "info": "bis ca. 10 Karten im Toploader · Haftung der Post bis 20 €"
+      },
+      {
+        "id": "gross-einwurf",
+        "name": "Großbrief + Einschreiben Einwurf",
+        "porto": {
+          "2026-01-01": 4.15,
+          "2027-01-01": 4.7
+        },
+        "maxKarten": 150,
+        "maxWert": 20,
+        "info": "bis ca. 150 Karten · Haftung der Post bis 20 €"
+      },
+      {
+        "id": "kompakt-wert",
+        "name": "Kompaktbrief + Einschreiben Wert",
+        "porto": {
+          "2026-01-01": 5.55,
+          "2027-01-01": 5.7
+        },
+        "maxKarten": 10,
+        "maxWert": 500,
+        "info": "bis ca. 10 Karten · versichert bis 500 € · Abgabe in der Filiale"
+      },
+      {
+        "id": "paket-2",
+        "name": "DHL Paket bis 2 kg",
+        "porto": {
+          "2026-01-01": 6.19
+        },
+        "maxKarten": 800,
+        "maxWert": 500,
+        "info": "bis ca. 800 Karten · versichert bis 500 €"
+      },
+      {
+        "id": "paket-5",
+        "name": "DHL Paket bis 5 kg",
+        "porto": {
+          "2026-01-01": 7.69
+        },
+        "maxKarten": 2200,
+        "maxWert": 500,
+        "info": "bis ca. 2.200 Karten · versichert bis 500 €"
+      },
+      {
+        "id": "paket-10",
+        "name": "DHL Paket bis 10 kg",
+        "porto": {
+          "2026-01-01": 10.49
+        },
+        "maxKarten": 4500,
+        "maxWert": 500,
+        "info": "bis ca. 4.500 Karten · versichert bis 500 €"
+      }
+    ],
+    "links": [
+      {
+        "text": "Briefpreise der Deutschen Post",
+        "url": "https://www.deutschepost.de/de/b/briefe-in-deutschland.html"
+      },
+      {
+        "text": "Einschreiben (Haftung & Preise)",
+        "url": "https://www.deutschepost.de/de/e/einschreiben.html"
+      },
+      {
+        "text": "Änderungen ab 2027",
+        "url": "https://www.deutschepost.de/de/a/aenderungen2027.html"
+      }
+    ]
+  }
+}
