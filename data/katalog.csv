@@ -494,10 +494,11 @@ EB03-011;But If We Ever See Each Other Again... Will You Call Me Your Shipmate?!
 EB03-011;But If We Ever See Each Other Again... Will You Call Me Your Shipmate?!!;2;;NM;;Karte;;;871972;;;;0,03;0,02;2
 EB03-012;Otama;1;;NM;;Karte;;;858288;;;;0,08;0,02;2
 EB03-012;Otama;2;;NM;;Karte;;;871976;;;;0,17;0,02;2
-EB03-013;Carrot;1;;NM;;Karte;;;858289;;;;0,11;0,02;4
-EB03-013;Carrot;2;;NM;;Karte;;;858290;;;;4,26;3,00;4
-EB03-013;Carrot;3;;NM;;Karte;;;871977;;;;0,17;0,02;4
-EB03-013;Carrot;4;;NM;;Karte;;;871978;;;;4,45;3,30;4
+EB03-013;Carrot;1;;NM;;Karte;;;858289;;;;0,11;0,02;5
+EB03-013;Carrot;2;;NM;;Karte;;;858290;;;;4,26;3,00;5
+EB03-013;Carrot;3;;NM;;Karte;;;871977;;;;0,17;0,02;5
+EB03-013;Carrot;4;;NM;;Karte;;;871978;;;;4,45;3,30;5
+EB03-013;Carrot;5;;NM;;Karte;;;928242;;;;;;5
 EB03-014;Kuina;1;;NM;;Karte;;;858291;;;;0,04;0,02;2
 EB03-014;Kuina;2;;NM;;Karte;;;871979;;;;0,02;0,02;2
 EB03-015;Camie;1;;NM;;Karte;;;858292;;;;0,05;0,02;2
@@ -539,8 +540,9 @@ EB03-026;Boa Hancock;3;;NM;;Karte;;;858362;;;;962,66;690,00;6
 EB03-026;Boa Hancock;4;;NM;;Karte;;;872009;;;;0,71;0,13;6
 EB03-026;Boa Hancock;5;;NM;;Karte;;;872010;;;;22,82;17,99;6
 EB03-026;Boa Hancock;6;;NM;;Karte;;;872232;;;;1277,01;750,00;6
-EB03-027;Marguerite;1;;NM;;Karte;;;858308;;;;0,11;0,02;2
-EB03-027;Marguerite;2;;NM;;Karte;;;872011;;;;0,11;0,02;2
+EB03-027;Marguerite;1;;NM;;Karte;;;858308;;;;0,11;0,02;3
+EB03-027;Marguerite;2;;NM;;Karte;;;872011;;;;0,11;0,02;3
+EB03-027;Marguerite;3;;NM;;Karte;;;928379;;;;;;3
 EB03-028;Yu;1;;NM;;Karte;;;858309;;;;0,05;0,02;2
 EB03-028;Yu;2;;NM;;Karte;;;872164;;;;0,04;0,02;2
 EB03-029;Insolent Fool!! Stand Down!!;1;;NM;;Karte;;;858310;;;;0,04;0,02;2
@@ -575,8 +577,9 @@ EB03-038;Thanks for the Treat.;1;;NM;;Karte;;;858325;;;;0,04;0,02;2
 EB03-038;Thanks for the Treat.;2;;NM;;Karte;;;872176;;;;0,06;0,02;2
 EB03-039;Ulti;1;;NM;;Karte;;;858326;;;;0,05;0,02;2
 EB03-039;Ulti;2;;NM;;Karte;;;872177;;;;0,17;0,02;2
-EB03-040;Kalifa;1;;NM;;Karte;;;858327;;;;0,04;0,02;2
-EB03-040;Kalifa;2;;NM;;Karte;;;872178;;;;0,06;0,02;2
+EB03-040;Kalifa;1;;NM;;Karte;;;858327;;;;0,04;0,02;3
+EB03-040;Kalifa;2;;NM;;Karte;;;872178;;;;0,06;0,02;3
+EB03-040;Kalifa;3;;NM;;Karte;;;928245;;;;;;3
 EB03-041;Kujyaku;1;;NM;;Karte;;;858328;;;;0,03;0,02;4
 EB03-041;Kujyaku;2;;NM;;Karte;;;858329;;;;4,83;3,99;4
 EB03-041;Kujyaku;3;;NM;;Karte;;;872180;;;;0,24;0,02;4
@@ -722,12 +725,13 @@ EB04-020;Shark Brick Fist;3;;NM;;Karte;;;870653;;;;0,03;0,02;3
 EB04-021;Igaram;1;;NM;;Karte;;;865294;;;;0,04;0,02;3
 EB04-021;Igaram;2;;NM;;Karte;;;865991;;;;0,23;0,05;3
 EB04-021;Igaram;3;;NM;;Karte;;;870654;;;;0,03;0,02;3
-EB04-022;Issho;1;;NM;;Karte;;;865295;;;;0,39;0,02;6
-EB04-022;Issho;2;;NM;;Karte;;;865296;;;;3,51;2,00;6
-EB04-022;Issho;3;;NM;;Karte;;;870672;;;;0,02;0,02;6
-EB04-022;Issho;4;;NM;;Karte;;;870674;;;;4,24;2,40;6
-EB04-022;Issho;5;;NM;;Karte;;;901342;;;;0,02;0,50;6
-EB04-022;Issho;6;;NM;;Karte;;;901349;;;;15,31;11,99;6
+EB04-022;Issho;1;;NM;;Karte;;;865295;;;;0,39;0,02;7
+EB04-022;Issho;2;;NM;;Karte;;;865296;;;;3,51;2,00;7
+EB04-022;Issho;3;;NM;;Karte;;;870672;;;;0,02;0,02;7
+EB04-022;Issho;4;;NM;;Karte;;;870674;;;;4,24;2,40;7
+EB04-022;Issho;5;;NM;;Karte;;;901342;;;;0,02;0,50;7
+EB04-022;Issho;6;;NM;;Karte;;;901349;;;;15,31;11,99;7
+EB04-022;Issho;7;;NM;;Karte;;;928246;;;;;;7
 EB04-023;Chaka & Pell;1;;NM;;Karte;;;865300;;;;0,14;0,02;6
 EB04-023;Chaka & Pell;2;;NM;;Karte;;;870677;;;;0,03;0,02;6
 EB04-023;Chaka & Pell;3;;NM;;Karte;;;884704;;;;5,00;4,00;6
@@ -1103,11 +1107,12 @@ OP01-007;Caribou;1;;NM;;Karte;;;690372;;;;0,04;;4
 OP01-007;Caribou;2;;NM;;Karte;;;690800;;;;0,08;0,02;4
 OP01-007;Caribou;3;;NM;;Karte;;;768139;;;;0,11;0,09;4
 OP01-007;Caribou;4;;NM;;Karte;;;768245;;;;0,05;0,02;4
-OP01-008;Cavendish;1;;NM;;Karte;;;690802;;;;0,03;0,02;5
-OP01-008;Cavendish;2;;NM;;Karte;;;690804;;;;2,73;2,50;5
-OP01-008;Cavendish;3;;NM;;Karte;;;768246;;;;0,03;0,02;5
-OP01-008;Cavendish;4;;NM;;Karte;;;768247;;;;0,91;0,40;5
-OP01-008;Cavendish;5;;NM;;Karte;;;874414;;;;0,70;0,05;5
+OP01-008;Cavendish;1;;NM;;Karte;;;690802;;;;0,03;0,02;6
+OP01-008;Cavendish;2;;NM;;Karte;;;690804;;;;2,73;2,50;6
+OP01-008;Cavendish;3;;NM;;Karte;;;768246;;;;0,03;0,02;6
+OP01-008;Cavendish;4;;NM;;Karte;;;768247;;;;0,91;0,40;6
+OP01-008;Cavendish;5;;NM;;Karte;;;874414;;;;0,70;0,05;6
+OP01-008;Cavendish;6;;NM;;Karte;;;928416;;;;;;6
 OP01-009;Carrot;1;;NM;;Karte;;;690805;;;;0,03;0,02;2
 OP01-009;Carrot;2;;NM;;Karte;;;768248;;;;0,05;0,02;2
 OP01-010;Komachiyo;1;;NM;;Karte;;;690806;;;;0,04;0,02;2
@@ -2807,15 +2812,16 @@ OP03-122;Sogeking;5;;NM;;Karte;;;744885;;;;12,56;6,00;8
 OP03-122;Sogeking;6;;NM;;Karte;;;744886;;;;439,03;379,90;8
 OP03-122;Sogeking;7;;NM;;Karte;;;781067;;;;350,00;800,00;8
 OP03-122;Sogeking;8;;NM;;Karte;;;799265;;;;941,91;450,00;8
-OP03-123;Charlotte Katakuri;1;;NM;;Karte;;;719420;;;;2,35;0,99;9
-OP03-123;Charlotte Katakuri;2;;NM;;Karte;;;720060;;;;17,34;15,00;9
-OP03-123;Charlotte Katakuri;3;;NM;;Karte;;;744887;;;;1,45;0,60;9
-OP03-123;Charlotte Katakuri;4;;NM;;Karte;;;744888;;;;14,05;11,50;9
-OP03-123;Charlotte Katakuri;5;;NM;;Karte;;;773425;;;;842,70;1000,00;9
-OP03-123;Charlotte Katakuri;6;;NM;;Karte;;;781068;;;;0,50;0,25;9
-OP03-123;Charlotte Katakuri;7;;NM;;Karte;;;781069;;;;11,31;7,95;9
-OP03-123;Charlotte Katakuri;8;;NM;;Karte;;;799266;;;;1,88;0,90;9
-OP03-123;Charlotte Katakuri;9;;NM;;Karte;;;799267;;;;51,10;34,00;9
+OP03-123;Charlotte Katakuri;1;;NM;;Karte;;;719420;;;;2,35;0,99;10
+OP03-123;Charlotte Katakuri;2;;NM;;Karte;;;720060;;;;17,34;15,00;10
+OP03-123;Charlotte Katakuri;3;;NM;;Karte;;;744887;;;;1,45;0,60;10
+OP03-123;Charlotte Katakuri;4;;NM;;Karte;;;744888;;;;14,05;11,50;10
+OP03-123;Charlotte Katakuri;5;;NM;;Karte;;;773425;;;;842,70;1000,00;10
+OP03-123;Charlotte Katakuri;6;;NM;;Karte;;;781068;;;;0,50;0,25;10
+OP03-123;Charlotte Katakuri;7;;NM;;Karte;;;781069;;;;11,31;7,95;10
+OP03-123;Charlotte Katakuri;8;;NM;;Karte;;;799266;;;;1,88;0,90;10
+OP03-123;Charlotte Katakuri;9;;NM;;Karte;;;799267;;;;51,10;34,00;10
+OP03-123;Charlotte Katakuri;10;;NM;;Karte;;;928378;;;;;;10
 OP04-001;Nefeltari Vivi;1;;NM;;Karte;;;732766;;;;0,14;0,02;4
 OP04-001;Nefeltari Vivi;2;;NM;;Karte;;;732767;;;;94,13;70,00;4
 OP04-001;Nefeltari Vivi;3;;NM;;Karte;;;733074;;;;0,28;0,05;4
@@ -6186,9 +6192,10 @@ OP09-103;Koala;3;;NM;;Karte;;;802986;;;;0,25;0,02;4
 OP09-103;Koala;4;;NM;;Karte;;;802987;;;;2,28;0,90;4
 OP09-104;Sabo;1;;NM;;Karte;;;786524;;;;0,09;0,02;2
 OP09-104;Sabo;2;;NM;;Karte;;;802988;;;;0,09;0,02;2
-OP09-105;Sanji;1;;NM;;Karte;;;786525;;;;0,02;0,02;3
-OP09-105;Sanji;2;;NM;;Karte;;;802989;;;;0,02;0,02;3
-OP09-105;Sanji;3;;NM;;Karte;;;803074;;;;2,15;0,90;3
+OP09-105;Sanji;1;;NM;;Karte;;;786525;;;;0,02;0,02;4
+OP09-105;Sanji;2;;NM;;Karte;;;802989;;;;0,02;0,02;4
+OP09-105;Sanji;3;;NM;;Karte;;;803074;;;;2,15;0,90;4
+OP09-105;Sanji;4;;NM;;Karte;;;928350;;;;;;4
 OP09-106;Nico Olvia;1;;NM;;Karte;;;786528;;;;0,04;0,02;9
 OP09-106;Nico Olvia;2;;NM;;Karte;;;802990;;;;0,10;0,02;9
 OP09-106;Nico Olvia;3;;NM;;Karte;;;803075;;;;1,37;0,99;9
@@ -6438,12 +6445,13 @@ OP10-043;Moocy;3;;NM;;Karte;;;817530;;;;0,66;0,19;3
 OP10-044;Cub;1;;NM;;Karte;;;802234;;;;0,11;0,02;3
 OP10-044;Cub;2;;NM;;Karte;;;817057;;;;0,05;0,02;3
 OP10-044;Cub;3;;NM;;Karte;;;817537;;;;2,48;0,20;3
-OP10-045;Cavendish;1;;NM;;Karte;;;802235;;;;0,24;0,02;6
-OP10-045;Cavendish;2;;NM;;Karte;;;802236;;;;3,74;2,50;6
-OP10-045;Cavendish;3;;NM;;Karte;;;817058;;;;0,66;0,02;6
-OP10-045;Cavendish;4;;NM;;Karte;;;817059;;;;6,49;5,00;6
-OP10-045;Cavendish;5;;NM;;Karte;;;890520;;;;23,19;20,99;6
-OP10-045;Cavendish;6;;NM;;Karte;;;890824;;;;30,15;29,00;6
+OP10-045;Cavendish;1;;NM;;Karte;;;802235;;;;0,24;0,02;7
+OP10-045;Cavendish;2;;NM;;Karte;;;802236;;;;3,74;2,50;7
+OP10-045;Cavendish;3;;NM;;Karte;;;817058;;;;0,66;0,02;7
+OP10-045;Cavendish;4;;NM;;Karte;;;817059;;;;6,49;5,00;7
+OP10-045;Cavendish;5;;NM;;Karte;;;890520;;;;23,19;20,99;7
+OP10-045;Cavendish;6;;NM;;Karte;;;890824;;;;30,15;29,00;7
+OP10-045;Cavendish;7;;NM;;Karte;;;928318;;;;;;7
 OP10-046;Kyros;1;;NM;;Karte;;;802237;;;;0,10;0,02;6
 OP10-046;Kyros;2;;NM;;Karte;;;802238;;;;2,36;1,50;6
 OP10-046;Kyros;3;;NM;;Karte;;;817060;;;;0,15;0,02;6
@@ -6480,9 +6488,10 @@ OP10-054;Blue Gilly;2;;NM;;Karte;;;817069;;;;0,05;0,02;3
 OP10-054;Blue Gilly;3;;NM;;Karte;;;817535;;;;0,83;0,20;3
 OP10-055;Marco;1;;NM;;Karte;;;802246;;;;0,04;0,02;2
 OP10-055;Marco;2;;NM;;Karte;;;817070;;;;0,09;0,02;2
-OP10-056;Mansherry;1;;NM;;Karte;;;802247;;;;0,12;0,02;3
-OP10-056;Mansherry;2;;NM;;Karte;;;817071;;;;0,04;0,02;3
-OP10-056;Mansherry;3;;NM;;Karte;;;817540;;;;1,24;0,90;3
+OP10-056;Mansherry;1;;NM;;Karte;;;802247;;;;0,12;0,02;4
+OP10-056;Mansherry;2;;NM;;Karte;;;817071;;;;0,04;0,02;4
+OP10-056;Mansherry;3;;NM;;Karte;;;817540;;;;1,24;0,90;4
+OP10-056;Mansherry;4;;NM;;Karte;;;928319;;;;;;4
 OP10-057;Leo;1;;NM;;Karte;;;802248;;;;0,06;0,02;5
 OP10-057;Leo;2;;NM;;Karte;;;817072;;;;0,05;0,02;5
 OP10-057;Leo;3;;NM;;Karte;;;830563;;;;0,75;0,57;5
@@ -7305,9 +7314,10 @@ OP12-020;Roronoa Zoro;12;;NM;;Karte;;;907972;;;;2,72;2,90;12
 OP12-021;Ipponmatsu;1;;NM;;Karte;;;830249;;;;0,03;0,02;3
 OP12-021;Ipponmatsu;2;;NM;;Karte;;;842913;;;;0,05;0,02;3
 OP12-021;Ipponmatsu;3;;NM;;Karte;;;843051;;;;0,32;0,05;3
-OP12-022;Inuarashi;1;;NM;;Karte;;;830250;;;;0,04;0,02;3
-OP12-022;Inuarashi;2;;NM;;Karte;;;842914;;;;0,03;0,02;3
-OP12-022;Inuarashi;3;;NM;;Karte;;;843052;;;;0,41;0,10;3
+OP12-022;Inuarashi;1;;NM;;Karte;;;830250;;;;0,04;0,02;4
+OP12-022;Inuarashi;2;;NM;;Karte;;;842914;;;;0,03;0,02;4
+OP12-022;Inuarashi;3;;NM;;Karte;;;843052;;;;0,41;0,10;4
+OP12-022;Inuarashi;4;;NM;;Karte;;;928320;;;;;;4
 OP12-023;Kawamatsu;1;;NM;;Karte;;;830251;;;;0,03;0,02;6
 OP12-023;Kawamatsu;2;;NM;;Karte;;;842915;;;;0,06;0,02;6
 OP12-023;Kawamatsu;3;;NM;;Karte;;;843094;;;;3,62;3,26;6
@@ -8650,14 +8660,15 @@ OP14-111;Perona;3;;NM;;Karte;;;865534;;;;0,24;0,02;6
 OP14-111;Perona;4;;NM;;Karte;;;865535;;;;10,98;9,00;6
 OP14-111;Perona;5;;NM;;Karte;;;926621;;;;6,17;5,45;6
 OP14-111;Perona;6;;NM;;Karte;;;927307;;;;90,00;100,00;6
-OP14-112;Boa Hancock;1;;NM;;Karte;;;861936;;;;0,76;0,20;8
-OP14-112;Boa Hancock;2;;NM;;Karte;;;861937;;;;26,21;28,80;8
-OP14-112;Boa Hancock;3;;NM;;Karte;;;861938;;;;250,50;184,99;8
-OP14-112;Boa Hancock;4;;NM;;Karte;;;865536;;;;2,78;1,65;8
-OP14-112;Boa Hancock;5;;NM;;Karte;;;865537;;;;40,42;30,00;8
-OP14-112;Boa Hancock;6;;NM;;Karte;;;865538;;;;308,92;250,00;8
-OP14-112;Boa Hancock;7;;NM;;Karte;;;882470;;;;3158,11;2380,00;8
-OP14-112;Boa Hancock;8;;NM;;Karte;;;888112;;;;;9000,00;8
+OP14-112;Boa Hancock;1;;NM;;Karte;;;861936;;;;0,76;0,20;9
+OP14-112;Boa Hancock;2;;NM;;Karte;;;861937;;;;26,21;28,80;9
+OP14-112;Boa Hancock;3;;NM;;Karte;;;861938;;;;250,50;184,99;9
+OP14-112;Boa Hancock;4;;NM;;Karte;;;865536;;;;2,78;1,65;9
+OP14-112;Boa Hancock;5;;NM;;Karte;;;865537;;;;40,42;30,00;9
+OP14-112;Boa Hancock;6;;NM;;Karte;;;865538;;;;308,92;250,00;9
+OP14-112;Boa Hancock;7;;NM;;Karte;;;882470;;;;3158,11;2380,00;9
+OP14-112;Boa Hancock;8;;NM;;Karte;;;888112;;;;;9000,00;9
+OP14-112;Boa Hancock;9;;NM;;Karte;;;928321;;;;;;9
 OP14-113;Marguerite;1;;NM;;Karte;;;861939;;;;0,08;0,02;3
 OP14-113;Marguerite;2;;NM;;Karte;;;865539;;;;0,02;0,02;3
 OP14-113;Marguerite;3;;NM;;Karte;;;866026;;;;2,00;2,00;3
@@ -9293,9 +9304,10 @@ OP16-051;Mohji & Cabaji;3;;NM;;Karte;;;891381;;;;0,63;0,02;3
 OP16-052;Monkey.D.Luffy;1;;NM;;Karte;;;890433;;;;0,07;0,02;3
 OP16-052;Monkey.D.Luffy;2;;NM;;Karte;;;890737;;;;0,06;0,02;3
 OP16-052;Monkey.D.Luffy;3;;NM;;Karte;;;891420;;;;20,49;10,00;3
-OP16-053;Roronoa Zoro;1;;NM;;Karte;;;890434;;;;0,10;0,02;3
-OP16-053;Roronoa Zoro;2;;NM;;Karte;;;890738;;;;0,04;0,02;3
-OP16-053;Roronoa Zoro;3;;NM;;Karte;;;891382;;;;1,99;1,35;3
+OP16-053;Roronoa Zoro;1;;NM;;Karte;;;890434;;;;0,10;0,02;4
+OP16-053;Roronoa Zoro;2;;NM;;Karte;;;890738;;;;0,04;0,02;4
+OP16-053;Roronoa Zoro;3;;NM;;Karte;;;891382;;;;1,99;1,35;4
+OP16-053;Roronoa Zoro;4;;NM;;Karte;;;928351;;;;;;4
 OP16-054;Mr.1;1;;NM;;Karte;;;890435;;;;0,27;0,02;3
 OP16-054;Mr.1;2;;NM;;Karte;;;890739;;;;0,21;0,02;3
 OP16-054;Mr.1;3;;NM;;Karte;;;923960;;;;;;3
@@ -9404,10 +9416,11 @@ OP16-083;Kouzuki Oden;3;;NM;;Karte;;;891393;;;;0,35;0,14;3
 OP16-084;Kouzuki Momonosuke;1;;NM;;Karte;;;890477;;;;0,10;0,02;3
 OP16-084;Kouzuki Momonosuke;2;;NM;;Karte;;;890781;;;;0,09;0,02;3
 OP16-084;Kouzuki Momonosuke;3;;NM;;Karte;;;891426;;;;1,61;0,93;3
-OP16-085;Kouzuki Momonosuke;1;;NM;;Karte;;;890478;;;;0,10;0,02;4
-OP16-085;Kouzuki Momonosuke;2;;NM;;Karte;;;890479;;;;4,79;5,50;4
-OP16-085;Kouzuki Momonosuke;3;;NM;;Karte;;;890782;;;;0,14;0,02;4
-OP16-085;Kouzuki Momonosuke;4;;NM;;Karte;;;890783;;;;7,59;7,49;4
+OP16-085;Kouzuki Momonosuke;1;;NM;;Karte;;;890478;;;;0,10;0,02;5
+OP16-085;Kouzuki Momonosuke;2;;NM;;Karte;;;890479;;;;4,79;5,50;5
+OP16-085;Kouzuki Momonosuke;3;;NM;;Karte;;;890782;;;;0,14;0,02;5
+OP16-085;Kouzuki Momonosuke;4;;NM;;Karte;;;890783;;;;7,59;7,49;5
+OP16-085;Kouzuki Momonosuke;5;;NM;;Karte;;;928322;;;;;;5
 OP16-086;Sanji;1;;NM;;Karte;;;890480;;;;0,07;0,02;3
 OP16-086;Sanji;2;;NM;;Karte;;;890784;;;;0,05;0,02;3
 OP16-086;Sanji;3;;NM;;Karte;;;891394;;;;0,86;0,75;3
@@ -9562,9 +9575,10 @@ OP17-013;Portgas.D.Ace;3;;NM;;Karte;;;904819;;;;0,12;0,02;3
 OP17-014;Whitey Bay;1;;NM;;Karte;;;903896;;;;0,07;0,02;3
 OP17-014;Whitey Bay;2;;NM;;Karte;;;904231;;;;0,20;0,10;3
 OP17-014;Whitey Bay;3;;NM;;Karte;;;904820;;;;0,03;0,02;3
-OP17-015;Marco;1;;NM;;Karte;;;903897;;;;0,06;0,02;3
-OP17-015;Marco;2;;NM;;Karte;;;904274;;;;1,18;0,83;3
-OP17-015;Marco;3;;NM;;Karte;;;904821;;;;0,02;0,02;3
+OP17-015;Marco;1;;NM;;Karte;;;903897;;;;0,06;0,02;4
+OP17-015;Marco;2;;NM;;Karte;;;904274;;;;1,18;0,83;4
+OP17-015;Marco;3;;NM;;Karte;;;904821;;;;0,02;0,02;4
+OP17-015;Marco;4;;NM;;Karte;;;928323;;;;;;4
 OP17-016;Rakuyo;1;;NM;;Karte;;;903898;;;;0,13;0,02;4
 OP17-016;Rakuyo;2;;NM;;Karte;;;904275;;;;0,98;0,50;4
 OP17-016;Rakuyo;3;;NM;;Karte;;;904822;;;;0,03;0,02;4
@@ -9604,11 +9618,12 @@ OP17-025;Building Snake;5;;NM;;Karte;;;904835;;;;1,50;0,05;5
 OP17-026;Fugar;1;;NM;;Karte;;;903912;;;;0,08;0,02;3
 OP17-026;Fugar;2;;NM;;Karte;;;904281;;;;0,78;0,35;3
 OP17-026;Fugar;3;;NM;;Karte;;;904836;;;;0,04;0,02;3
-OP17-027;Benn.Beckman;1;;NM;;Karte;;;903913;;;;0,12;0,02;5
-OP17-027;Benn.Beckman;2;;NM;;Karte;;;903914;;;;4,03;3,00;5
-OP17-027;Benn.Beckman;3;;NM;;Karte;;;904837;;;;0,02;0,02;5
-OP17-027;Benn.Beckman;4;;NM;;Karte;;;904838;;;;2,99;2,85;5
-OP17-027;Benn.Beckman;5;;NM;;Karte;;;923967;;;;29,58;30,00;5
+OP17-027;Benn.Beckman;1;;NM;;Karte;;;903913;;;;0,12;0,02;6
+OP17-027;Benn.Beckman;2;;NM;;Karte;;;903914;;;;4,03;3,00;6
+OP17-027;Benn.Beckman;3;;NM;;Karte;;;904837;;;;0,02;0,02;6
+OP17-027;Benn.Beckman;4;;NM;;Karte;;;904838;;;;2,99;2,85;6
+OP17-027;Benn.Beckman;5;;NM;;Karte;;;923967;;;;29,58;30,00;6
+OP17-027;Benn.Beckman;6;;NM;;Karte;;;928386;;;;;;6
 OP17-028;Bonk Punch & Monster;1;;NM;;Karte;;;903915;;;;0,04;0,02;3
 OP17-028;Bonk Punch & Monster;2;;NM;;Karte;;;904234;;;;0,34;0,20;3
 OP17-028;Bonk Punch & Monster;3;;NM;;Karte;;;904839;;;;0,04;0,02;3
@@ -9828,10 +9843,12 @@ OP17-091;Brook;3;;NM;;Karte;;;904933;;;;0,02;0,02;3
 OP17-092;Brogy;1;;NM;;Karte;;;904113;;;;0,04;0,02;3
 OP17-092;Brogy;2;;NM;;Karte;;;904297;;;;0,71;0,37;3
 OP17-092;Brogy;3;;NM;;Karte;;;904944;;;;0,06;0,02;3
-OP17-093;Monkey.D.Luffy;1;;NM;;Karte;;;904114;;;;1,07;0,19;4
-OP17-093;Monkey.D.Luffy;2;;NM;;Karte;;;904115;;;;11,92;11,50;4
-OP17-093;Monkey.D.Luffy;3;;NM;;Karte;;;904946;;;;0,57;0,10;4
-OP17-093;Monkey.D.Luffy;4;;NM;;Karte;;;904948;;;;13,76;9,89;4
+OP17-093;Monkey.D.Luffy;1;;NM;;Karte;;;904114;;;;1,07;0,19;6
+OP17-093;Monkey.D.Luffy;2;;NM;;Karte;;;904115;;;;11,92;11,50;6
+OP17-093;Monkey.D.Luffy;3;;NM;;Karte;;;904946;;;;0,57;0,10;6
+OP17-093;Monkey.D.Luffy;4;;NM;;Karte;;;904948;;;;13,76;9,89;6
+OP17-093;Monkey.D.Luffy;5;;NM;;Karte;;;928324;;;;;;6
+OP17-093;Monkey.D.Luffy;6;;NM;;Karte;;;928325;;;;;;6
 OP17-094;Rodo;1;;NM;;Karte;;;904116;;;;0,09;0,02;3
 OP17-094;Rodo;2;;NM;;Karte;;;904298;;;;1,58;0,89;3
 OP17-094;Rodo;3;;NM;;Karte;;;904950;;;;0,05;0,02;3
@@ -10214,9 +10231,10 @@ OP18-090;Brook;3;;NM;;Karte;;;927006;;;;;0,02;3
 OP18-091;Brogy;1;;NM;;Karte;;;923780;;;;0,02;0,02;3
 OP18-091;Brogy;2;;NM;;Karte;;;925685;;;;0,18;0,19;3
 OP18-091;Brogy;3;;NM;;Karte;;;927007;;;;;0,02;3
-OP18-092;Roronoa Zoro;1;;NM;;Karte;;;923781;;;;0,05;0,02;3
-OP18-092;Roronoa Zoro;2;;NM;;Karte;;;925758;;;;5,15;4,00;3
-OP18-092;Roronoa Zoro;3;;NM;;Karte;;;927008;;;;0,05;0,02;3
+OP18-092;Roronoa Zoro;1;;NM;;Karte;;;923781;;;;0,05;0,02;4
+OP18-092;Roronoa Zoro;2;;NM;;Karte;;;925758;;;;5,15;4,00;4
+OP18-092;Roronoa Zoro;3;;NM;;Karte;;;927008;;;;0,05;0,02;4
+OP18-092;Roronoa Zoro;4;;NM;;Karte;;;928377;;;;;;4
 OP18-093;Sleeptids;1;;NM;;Karte;;;923782;;;;0,02;0,02;6
 OP18-093;Sleeptids;2;;NM;;Karte;;;923783;;;;0,02;0,02;6
 OP18-093;Sleeptids;3;;NM;;Karte;;;923784;;;;0,02;0,02;6
@@ -10834,15 +10852,17 @@ P-108;Monkey.D.Luffy;4;;NM;;Karte;;;904398;;;;3,65;2,99;6
 P-108;Monkey.D.Luffy;5;;NM;;Karte;;;920187;;;;6,73;4,25;6
 P-108;Monkey.D.Luffy;6;;NM;;Karte;;;920188;;;;4,72;3,99;6
 P-109;Portgas.D.Ace;1;;NM;;Karte;;;854589;;;;2,25;2,50;1
-P-110;Monkey.D.Luffy;1;;NM;;Karte;;;847921;;;;88,27;68,00;4
-P-110;Monkey.D.Luffy;2;;NM;;Karte;;;902504;;;;;150,00;4
-P-110;Monkey.D.Luffy;3;;NM;;Karte;;;904170;;;;120,03;64,99;4
-P-110;Monkey.D.Luffy;4;;NM;;Karte;;;904171;;;;2,69;2,00;4
-P-111;Nico Robin;1;;NM;;Karte;;;858519;;;;9,84;6,65;5
-P-111;Nico Robin;2;;NM;;Karte;;;858520;;;;32,06;29,95;5
-P-111;Nico Robin;3;;NM;;Karte;;;875027;;;;5,23;2,99;5
-P-111;Nico Robin;4;;NM;;Karte;;;875028;;;;189,34;130,00;5
-P-111;Nico Robin;5;;NM;;Karte;;;926624;;;;7,98;6,98;5
+P-110;Monkey.D.Luffy;1;;NM;;Karte;;;847921;;;;88,27;68,00;5
+P-110;Monkey.D.Luffy;2;;NM;;Karte;;;902504;;;;;150,00;5
+P-110;Monkey.D.Luffy;3;;NM;;Karte;;;904170;;;;120,03;64,99;5
+P-110;Monkey.D.Luffy;4;;NM;;Karte;;;904171;;;;2,69;2,00;5
+P-110;Monkey.D.Luffy;5;;NM;;Karte;;;928349;;;;;;5
+P-111;Nico Robin;1;;NM;;Karte;;;858519;;;;9,84;6,65;6
+P-111;Nico Robin;2;;NM;;Karte;;;858520;;;;32,06;29,95;6
+P-111;Nico Robin;3;;NM;;Karte;;;875027;;;;5,23;2,99;6
+P-111;Nico Robin;4;;NM;;Karte;;;875028;;;;189,34;130,00;6
+P-111;Nico Robin;5;;NM;;Karte;;;926624;;;;7,98;6,98;6
+P-111;Nico Robin;6;;NM;;Karte;;;928380;;;;;;6
 P-112;Nami;1;;NM;;Karte;;;858521;;;;17,39;14,95;6
 P-112;Nami;2;;NM;;Karte;;;858522;;;;49,86;40,00;6
 P-112;Nami;3;;NM;;Karte;;;858523;;;;;1950,00;6
@@ -10959,7 +10979,8 @@ P-155;Trafalgar Law;2;;NM;;Karte;;;896418;;;;0,49;0,08;3
 P-155;Trafalgar Law;3;;NM;;Karte;;;913199;;;;;45,00;3
 P-157;Monkey.D.Luffy;1;;NM;;Karte;;;902531;;;;4,88;2,90;2
 P-157;Monkey.D.Luffy;2;;NM;;Karte;;;907970;;;;1,09;0,49;2
-P-158;Minotaur;1;;NM;;Karte;;;923979;;;;5,00;;1
+P-158;Minotaur;1;;NM;;Karte;;;923979;;;;5,00;;2
+P-158;Minotaur;2;;NM;;Karte;;;928326;;;;;;2
 P-159;Monkey.D.Luffy;1;;NM;;Karte;;;896414;;;;199,87;180,00;4
 P-159;Monkey.D.Luffy;2;;NM;;Karte;;;896415;;;;74,68;350,00;4
 P-159;Monkey.D.Luffy;3;;NM;;Karte;;;896416;;;;7,67;4,99;4
@@ -12660,10 +12681,11 @@ ST34-002;Charlotte Cracker;1;;NM;;Karte;;;900536;;;;0,04;0,02;2
 ST34-002;Charlotte Cracker;2;;NM;;Karte;;;910954;;;;;1,00;2
 ST34-003;Charlotte Brulee;1;;NM;;Karte;;;900537;;;;1,28;0,99;2
 ST34-003;Charlotte Brulee;2;;NM;;Karte;;;910955;;;;;1,00;2
-ST34-004;Charlotte Linlin;1;;NM;;Karte;;;900538;;;;4,09;3,25;4
-ST34-004;Charlotte Linlin;2;;NM;;Karte;;;910956;;;;3,00;5,00;4
-ST34-004;Charlotte Linlin;3;;NM;;Karte;;;923821;;;;54,49;47,50;4
-ST34-004;Charlotte Linlin;4;;NM;;Karte;;;927046;;;;;55,99;4
+ST34-004;Charlotte Linlin;1;;NM;;Karte;;;900538;;;;4,09;3,25;5
+ST34-004;Charlotte Linlin;2;;NM;;Karte;;;910956;;;;3,00;5,00;5
+ST34-004;Charlotte Linlin;3;;NM;;Karte;;;923821;;;;54,49;47,50;5
+ST34-004;Charlotte Linlin;4;;NM;;Karte;;;927046;;;;;55,99;5
+ST34-004;Charlotte Linlin;5;;NM;;Karte;;;928327;;;;;;5
 ST34-005;Baron Tamago & Pekoms;1;;NM;;Karte;;;900539;;;;0,07;0,02;2
 ST34-005;Baron Tamago & Pekoms;2;;NM;;Karte;;;910957;;;;;1,00;2
 ST35-001;Hack;1;;NM;;Karte;;;900563;;;;0,08;0,02;2
