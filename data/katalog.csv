@@ -12709,37 +12709,71 @@ ST36-004;Bartolomeo;1;;NM;;Karte;;;900581;;;;0,13;0,02;2
 ST36-004;Bartolomeo;2;;NM;;Karte;;;910983;;;;;1,00;2
 ST36-005;"Eustass""""Captain""""Kid";1;;NM;;Karte;;;900582;;;;1,39;0,80;2
 ST36-005;"Eustass""""Captain""""Kid";2;;NM;;Karte;;;910984;;;;3,00;2,99;2
-ST37-001;Monkey.D.Luffy;1;;NM;;Karte;;;928817;;;;10,84;0,89;1
-ST37-002;Usopp;1;;NM;;Karte;;;928818;;;;1,00;0,02;1
-ST37-003;Sanji;1;;NM;;Karte;;;928819;;;;2,10;0,02;1
-ST37-004;Tony Tony.Chopper;1;;NM;;Karte;;;928820;;;;2,07;0,02;1
-ST37-005;Nami;1;;NM;;Karte;;;928821;;;;2,59;0,02;1
-ST37-006;Portgas.D.Ace;1;;NM;;Karte;;;928822;;;;1,59;0,02;1
-ST37-007;Monkey.D.Luffy;1;;NM;;Karte;;;928823;;;;3,58;1,89;1
-ST37-008;Roronoa Zoro;1;;NM;;Karte;;;928824;;;;2,34;0,02;1
-ST37-009;Igaram;1;;NM;;Karte;;;928825;;;;1,31;0,02;1
-ST37-010;Koza;1;;NM;;Karte;;;928826;;;;0,54;0,02;1
-ST37-011;Smoker;1;;NM;;Karte;;;928827;;;;0,38;0,02;1
-ST37-012;Chaka & Pell;1;;NM;;Karte;;;928828;;;;1,50;0,02;1
-ST37-013;Nefeltari Vivi & Karoo;1;;NM;;Karte;;;928829;;;;1,95;0,88;1
-ST37-014;Eyelashes;1;;NM;;Karte;;;928830;;;;1,36;0,02;1
-ST37-015;You're the One Who's a Minnow!!!;1;;NM;;Karte;;;928831;;;;1,21;0,18;1
-ST37-016;You Still Don't Get It!!;1;;NM;;Karte;;;928832;;;;0,34;0,02;1
-ST37-017;I'm Gonna Defeat You!!!;1;;NM;;Karte;;;928833;;;;0,78;0,02;1
-ST38-001;Mr.0;1;;NM;;Karte;;;928834;;;;11,83;0,69;1
-ST38-002;Ms. Wednesday;1;;NM;;Karte;;;928835;;;;2,13;0,02;1
-ST38-003;Ms. All Sunday;1;;NM;;Karte;;;928836;;;;2,88;1,00;1
-ST38-004;Miss.Goldenweek;1;;NM;;Karte;;;928837;;;;1,15;0,02;1
-ST38-005;Miss Doublefinger;1;;NM;;Karte;;;928838;;;;1,28;0,02;1
-ST38-006;Miss.Valentine;1;;NM;;Karte;;;928839;;;;1,72;0,02;1
-ST38-007;Miss.MerryChristmas;1;;NM;;Karte;;;928840;;;;0,19;0,02;1
-ST38-008;Mr.0;1;;NM;;Karte;;;928841;;;;4,67;0,99;1
-ST38-009;Mr.1;1;;NM;;Karte;;;928842;;;;0,58;0,02;1
-ST38-010;Mr.2.Bon.Kurei;1;;NM;;Karte;;;928843;;;;0,85;0,02;1
-ST38-011;Mr.3;1;;NM;;Karte;;;928844;;;;1,51;0,02;1
-ST38-012;Mr.4;1;;NM;;Karte;;;928845;;;;2,40;0,02;1
-ST38-013;Mr.5;1;;NM;;Karte;;;928846;;;;2,07;0,02;1
-ST38-014;Mr.9;1;;NM;;Karte;;;928847;;;;0,66;0,02;1
-ST38-015;Don't Be So Full of Yourself. Fish Bait.;1;;NM;;Karte;;;928848;;;;0,28;0,02;1
-ST38-016;Do You Realize Who I Am?!;1;;NM;;Karte;;;928849;;;;1,31;0,10;1
-ST38-017;I've Won. Soon the Poison Will Start to Take Effect.;1;;NM;;Karte;;;928850;;;;0,53;0,02;1
+ST37-001;Monkey.D.Luffy;1;;NM;;Karte;;;928817;;;;10,84;0,89;2
+ST37-001;Monkey.D.Luffy;2;;NM;;Karte;;;929581;;;;;;2
+ST37-002;Usopp;1;;NM;;Karte;;;928818;;;;1,00;0,02;2
+ST37-002;Usopp;2;;NM;;Karte;;;929582;;;;;;2
+ST37-003;Sanji;1;;NM;;Karte;;;928819;;;;2,10;0,02;2
+ST37-003;Sanji;2;;NM;;Karte;;;929583;;;;;;2
+ST37-004;Tony Tony.Chopper;1;;NM;;Karte;;;928820;;;;2,07;0,02;2
+ST37-004;Tony Tony.Chopper;2;;NM;;Karte;;;929584;;;;;;2
+ST37-005;Nami;1;;NM;;Karte;;;928821;;;;2,59;0,02;2
+ST37-005;Nami;2;;NM;;Karte;;;929585;;;;;;2
+ST37-006;Portgas.D.Ace;1;;NM;;Karte;;;928822;;;;1,59;0,02;2
+ST37-006;Portgas.D.Ace;2;;NM;;Karte;;;929586;;;;;;2
+ST37-007;Monkey.D.Luffy;1;;NM;;Karte;;;928823;;;;3,58;1,89;2
+ST37-007;Monkey.D.Luffy;2;;NM;;Karte;;;929587;;;;;;2
+ST37-008;Roronoa Zoro;1;;NM;;Karte;;;928824;;;;2,34;0,02;2
+ST37-008;Roronoa Zoro;2;;NM;;Karte;;;929588;;;;;;2
+ST37-009;Igaram;1;;NM;;Karte;;;928825;;;;1,31;0,02;2
+ST37-009;Igaram;2;;NM;;Karte;;;929589;;;;;;2
+ST37-010;Koza;1;;NM;;Karte;;;928826;;;;0,54;0,02;2
+ST37-010;Koza;2;;NM;;Karte;;;929590;;;;;;2
+ST37-011;Smoker;1;;NM;;Karte;;;928827;;;;0,38;0,02;2
+ST37-011;Smoker;2;;NM;;Karte;;;929591;;;;;;2
+ST37-012;Chaka & Pell;1;;NM;;Karte;;;928828;;;;1,50;0,02;2
+ST37-012;Chaka & Pell;2;;NM;;Karte;;;929592;;;;;;2
+ST37-013;Nefeltari Vivi & Karoo;1;;NM;;Karte;;;928829;;;;1,95;0,88;2
+ST37-013;Nefeltari Vivi & Karoo;2;;NM;;Karte;;;929593;;;;;;2
+ST37-014;Eyelashes;1;;NM;;Karte;;;928830;;;;1,36;0,02;2
+ST37-014;Eyelashes;2;;NM;;Karte;;;929594;;;;;;2
+ST37-015;You're the One Who's a Minnow!!!;1;;NM;;Karte;;;928831;;;;1,21;0,18;2
+ST37-015;You're the One Who's a Minnow!!!;2;;NM;;Karte;;;929595;;;;;;2
+ST37-016;You Still Don't Get It!!;1;;NM;;Karte;;;928832;;;;0,34;0,02;2
+ST37-016;You Still Don't Get It!!;2;;NM;;Karte;;;929596;;;;;;2
+ST37-017;I'm Gonna Defeat You!!!;1;;NM;;Karte;;;928833;;;;0,78;0,02;2
+ST37-017;I'm Gonna Defeat You!!!;2;;NM;;Karte;;;929597;;;;;;2
+ST38-001;Mr.0;1;;NM;;Karte;;;928834;;;;11,83;0,69;2
+ST38-001;Mr.0;2;;NM;;Karte;;;929598;;;;;;2
+ST38-002;Ms. Wednesday;1;;NM;;Karte;;;928835;;;;2,13;0,02;2
+ST38-002;Ms. Wednesday;2;;NM;;Karte;;;929599;;;;;;2
+ST38-003;Ms. All Sunday;1;;NM;;Karte;;;928836;;;;2,88;1,00;2
+ST38-003;Ms. All Sunday;2;;NM;;Karte;;;929600;;;;;;2
+ST38-004;Miss.Goldenweek;1;;NM;;Karte;;;928837;;;;1,15;0,02;2
+ST38-004;Miss.Goldenweek;2;;NM;;Karte;;;929601;;;;;;2
+ST38-005;Miss Doublefinger;1;;NM;;Karte;;;928838;;;;1,28;0,02;2
+ST38-005;Miss Doublefinger;2;;NM;;Karte;;;929602;;;;;;2
+ST38-006;Miss.Valentine;1;;NM;;Karte;;;928839;;;;1,72;0,02;2
+ST38-006;Miss.Valentine;2;;NM;;Karte;;;929603;;;;;;2
+ST38-007;Miss.MerryChristmas;1;;NM;;Karte;;;928840;;;;0,19;0,02;2
+ST38-007;Miss.MerryChristmas;2;;NM;;Karte;;;929604;;;;;;2
+ST38-008;Mr.0;1;;NM;;Karte;;;928841;;;;4,67;0,99;2
+ST38-008;Mr.0;2;;NM;;Karte;;;929605;;;;;;2
+ST38-009;Mr.1;1;;NM;;Karte;;;928842;;;;0,58;0,02;2
+ST38-009;Mr.1;2;;NM;;Karte;;;929606;;;;;;2
+ST38-010;Mr.2.Bon.Kurei;1;;NM;;Karte;;;928843;;;;0,85;0,02;2
+ST38-010;Mr.2.Bon.Kurei;2;;NM;;Karte;;;929607;;;;;;2
+ST38-011;Mr.3;1;;NM;;Karte;;;928844;;;;1,51;0,02;2
+ST38-011;Mr.3;2;;NM;;Karte;;;929608;;;;;;2
+ST38-012;Mr.4;1;;NM;;Karte;;;928845;;;;2,40;0,02;2
+ST38-012;Mr.4;2;;NM;;Karte;;;929609;;;;;;2
+ST38-013;Mr.5;1;;NM;;Karte;;;928846;;;;2,07;0,02;2
+ST38-013;Mr.5;2;;NM;;Karte;;;929610;;;;;;2
+ST38-014;Mr.9;1;;NM;;Karte;;;928847;;;;0,66;0,02;2
+ST38-014;Mr.9;2;;NM;;Karte;;;929611;;;;;;2
+ST38-015;Don't Be So Full of Yourself. Fish Bait.;1;;NM;;Karte;;;928848;;;;0,28;0,02;2
+ST38-015;Don't Be So Full of Yourself. Fish Bait.;2;;NM;;Karte;;;929612;;;;;;2
+ST38-016;Do You Realize Who I Am?!;1;;NM;;Karte;;;928849;;;;1,31;0,10;2
+ST38-016;Do You Realize Who I Am?!;2;;NM;;Karte;;;929613;;;;;;2
+ST38-017;I've Won. Soon the Poison Will Start to Take Effect.;1;;NM;;Karte;;;928850;;;;0,53;0,02;2
+ST38-017;I've Won. Soon the Poison Will Start to Take Effect.;2;;NM;;Karte;;;929614;;;;;;2
